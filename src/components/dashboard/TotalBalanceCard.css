@@ -1,0 +1,35 @@
+.balance-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  display: flex; flex-direction: column; gap: var(--space-md);
+  animation-delay: 0.05s;
+}
+
+.balance-card__label { font-size: 18px; font-weight: 700; color: var(--text-primary); letter-spacing: -0.3px; }
+
+.balance-card__amount {
+  font-size: 42px; font-weight: 800;
+  color: var(--accent-green);
+  letter-spacing: -2px; line-height: 1;
+  font-family: var(--font-display);
+}
+
+.balance-card__change { font-size: 12px; color: var(--accent-green); font-weight: 500; display: flex; align-items: center; gap: 4px; }
+
+.balance-card__actions { display: flex; gap: var(--space-sm); flex-wrap: wrap; margin-top: var(--space-sm); }
+
+.balance-card__btn {
+  flex: 1; min-width: 110px;
+  padding: 10px 16px; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 600; font-family: var(--font-display);
+  cursor: pointer; border: 1px solid transparent;
+  transition: all var(--transition-fast); white-space: nowrap;
+}
+
+.balance-card__btn--primary { background: var(--text-primary); color: var(--bg-primary); border-color: var(--text-primary); }
+.balance-card__btn--primary:hover { background: var(--accent-green); border-color: var(--accent-green); color: #000; }
+
+.balance-card__btn--ghost { background: transparent; color: var(--text-primary); border-color: var(--border-accent); }
+.balance-card__btn--ghost:hover { background: var(--bg-elevated); border-color: var(--text-muted); }

@@ -1,24 +1,21 @@
-import logo from './logo.svg';
+import React from 'react';
+import './index.css';
 import './App.css';
+import { WalletProvider } from './context/WalletContext';
+import { ModalProvider } from './context/ModalContext';
+import Dashboard from './pages/Dashboard';
+import ModalManager from './components/modals/ModalManager';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <WalletProvider>
+      <ModalProvider>
+        <div className="app-root">
+          <Dashboard />
+          <ModalManager />
+        </div>
+      </ModalProvider>
+    </WalletProvider>
   );
 }
 

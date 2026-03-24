@@ -1,0 +1,36 @@
+.txn-history {
+  background: var(--bg-card); border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg); padding: var(--space-xl);
+  display: flex; flex-direction: column; gap: var(--space-lg);
+}
+
+.txn-history__header { display: flex; align-items: center; justify-content: space-between; }
+.txn-history__title  { font-size: 20px; font-weight: 700; color: var(--text-primary); letter-spacing: -0.5px; }
+.txn-history__menu   { background: none; border: none; cursor: pointer; color: var(--text-secondary); font-size: 18px; padding: 4px; }
+.txn-history__menu:hover { color: var(--text-primary); }
+.txn-history__list   { display: flex; flex-direction: column; }
+.txn-history__empty  { color: var(--text-muted); font-size: 13px; text-align: center; padding: var(--space-xl) 0; }
+
+.txn-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: var(--space-md) 0; border-bottom: 1px solid var(--border-subtle); gap: var(--space-md);
+}
+.txn-item:last-child { border-bottom: none; }
+
+.txn-item__left { display: flex; align-items: flex-start; gap: var(--space-md); flex: 1; min-width: 0; }
+
+.txn-item__icon {
+  width: 32px; height: 32px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 700; flex-shrink: 0;
+}
+.txn-item__icon--deposit    { background: var(--accent-green-dim); color: var(--accent-green); border: 1px solid var(--accent-green-glow); }
+.txn-item__icon--withdrawal { background: rgba(255,82,82,0.1); color: var(--error); border: 1px solid rgba(255,82,82,0.2); }
+
+.txn-item__info   { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.txn-item__label  { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+.txn-item__amount { font-size: 13px; font-family: var(--font-mono); }
+.txn-item__amount--deposit    { color: var(--accent-green); }
+.txn-item__amount--withdrawal { color: var(--error); }
+.txn-item__date   { font-size: 11px; color: var(--text-muted); font-family: var(--font-mono); }
+.txn-item__status { font-size: 12px; font-weight: 600; flex-shrink: 0; }

@@ -1,0 +1,16 @@
+.wallet-chart {
+  background: var(--bg-card); border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg); padding: var(--space-xl);
+  display: flex; flex-direction: column; gap: var(--space-lg);
+}
+
+.wallet-chart__header { display: flex; align-items: flex-start; justify-content: space-between; }
+.wallet-chart__title  { font-size: 20px; font-weight: 700; color: var(--text-primary); letter-spacing: -0.5px; }
+.wallet-chart__subtitle { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+.wallet-chart__menu { background: none; border: none; cursor: pointer; color: var(--text-secondary); font-size: 18px; padding: 4px; }
+.wallet-chart__menu:hover { color: var(--text-primary); }
+.wallet-chart__graph { width: 100%; }
+
+.chart-tooltip { background: var(--bg-elevated); border: 1px solid var(--border-accent); border-radius: var(--radius-sm); padding: 8px 12px; }
+.chart-tooltip__label { font-size: 11px; color: var(--text-muted); font-family: var(--font-mono); }
+.chart-tooltip__value { font-size: 14px; font-weight: 700; color: var(--accent-green); font-family: var(--font-mono); }
